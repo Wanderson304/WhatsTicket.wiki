@@ -23,4 +23,7 @@ https://www.youtube.com/watch?v=4WsbU7-Wr-o&list=PLD1bBBnjWFlCr1HLNsHKRYmO_15v4u
 Curso Whaticket SaaS <br>
 https://www.youtube.com/watch?v=hBuFLkIoMY4&list=PLUvj5P0l-wjSgdyBj1CwWZ4UkBaOIqyWZ
 
+[INSTALAÇÃO WHATICKET](https://econhecimento.com/whaticket-aapnel/) <br>
+
+[Canal de ajuda e conteúdo ??](https://whaticket.online/d/5-instalacao-local-windows) <br> 
 
