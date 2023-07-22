@@ -11,11 +11,13 @@ Situações no Whats: <br>
 - Tem  7 clientes chamando no WhatsApp mas só pode atender um por vez <br>
 Porque  a empresa tem apenas um único WhatsApp  <br>
 
-- - cliente chamou no Whats para falar com financeiro mas mas o vendedor estar usando o celular. <br>
+- cliente chamou no Whats para falar com financeiro mas mas o vendedor estar usando o celular. <br>
 
 **Apresentações**
 
 Faça apresentação/video personalizada para cada seguimento: <br>
+
+[[Nos videos faça exemplo de caso de uso para cada seguimento]] <br>
 
 - Recepção de clinica/consultório média
 - Salão de beleza
