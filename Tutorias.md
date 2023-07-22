@@ -7,3 +7,4 @@
 [Exportando dados em massa no Whaticket de graça](https://www.youtube.com/watch?v=-FJm9oCYjgY&list=PLVvbmF6_9sfxVUvLehj0MTeUzZkIwJSwQ&index=17) <br>
 [Limitando conexões e usuários no Whaticket de graça](https://www.youtube.com/watch?v=SH5eh-jzVLg&list=PLVvbmF6_9sfxVUvLehj0MTeUzZkIwJSwQ&index=16) <br> 
 [Vários tutorias do Whaticket](https://www.youtube.com/playlist?list=PLVvbmF6_9sfxVUvLehj0MTeUzZkIwJSwQ)<br>
+[Envie notificações via e-mail direto do seu Whaticket de graça](https://www.youtube.com/watch?v=_vmwpFKoWQ8&list=PLVvbmF6_9sfxVUvLehj0MTeUzZkIwJSwQ&index=24) <br>
