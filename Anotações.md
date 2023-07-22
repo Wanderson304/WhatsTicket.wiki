@@ -2,6 +2,8 @@
 
 Fork: https://github.com/wppconnect-team/whaticket <br>
 
+[Script Chatbot Modelo Saas Whaticket](https://produto.mercadolivre.com.br/MLB-3373907377-script-chatbot-modelo-saas-whaticket-_JM#position=22&search_layout=grid&type=item&tracking_id=dc37e247-0f89-4567-aa43-fc0759f7888d)  - Opção de compra<br>
+
 Script WhatsTicket 2.9 – Multi Atendentes e Multi Departamentos SAAS <br>
 https://vip.plwdesign.online/?product=script-whatsticket-multi-atendentes-e-multi-departamentos-saas <br>
 
