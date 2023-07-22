@@ -10,5 +10,6 @@
 
 [Instalador Automático Whaticket - Atualizado e Definitivo - Método Único](https://www.youtube.com/watch?v=o9gT2roYSvA) <br>
 
-[Forção TOP Comunidade ZDG](https://comunidadezdg.com.br/jun23/?gclid=Cj0KCQjw_O2lBhCFARIsAB0E8B8MFeBRTarR2MG8w1-K5w9S3QmiJCaiN-7Vh7uP_DZTFJkYXTCgmqQaAmeJEALw_wcB) <br>
+[Formação Avançado Chatbo para Whats](https://econhecimento.com/chatbot-wa/) <br> 
+[Forção Comunidade ZDG](https://comunidadezdg.com.br/jun23/?gclid=Cj0KCQjw_O2lBhCFARIsAB0E8B8MFeBRTarR2MG8w1-K5w9S3QmiJCaiN-7Vh7uP_DZTFJkYXTCgmqQaAmeJEALw_wcB) <br>
 
