@@ -20,7 +20,7 @@ Faça apresentação/video personalizada para cada seguimento: <br>
 [[Nos videos faça exemplo de caso de uso para cada seguimento]] <br>
 
 - Recepção de clinica/consultório média
-- Salão de beleza
+- Salão de beleza (Estica, cabelo, consultorio) 
 - Famarcia
 - Venda de peças e acessórios
 - Pizarias
