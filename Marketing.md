@@ -31,3 +31,6 @@ Faça apresentação/video personalizada para cada seguimento: <br>
 - Faça uma lista de possíveis clientes e prepare uma abordagem direta <br>
 - Criar panfletos de acordo de cada seguimento, para abordagem direta <br>
 
+**Outros**
+
+- Criar campanhas para quem assistir o video da ferramenta (Sorteio de pix) <br>
